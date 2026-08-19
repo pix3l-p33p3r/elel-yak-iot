@@ -27,6 +27,7 @@ metadata:
   name: elel-yak-playground
   namespace: dev
 spec:
+  type: LoadBalancer
   selector:
     app: elel-yak-playground
   ports:
